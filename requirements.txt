@@ -1,5 +1,5 @@
 # Versões iguais às do ambiente virtual que já funcionava (Python 3.11, Windows)
-numpy==2.4.6
-pandas==3.0.6
-openpyxl==3.1.5
-pywin32==312
+numpy
+pandas
+openpyxl
+pywin32
